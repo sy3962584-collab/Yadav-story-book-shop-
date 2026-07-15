@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Story Book World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+body{
+    background:#f7fbff;
+}
+
+/* Header */
+header{
+    background:linear-gradient(90deg,#4fc3f7,#ff80ab);
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.offer{
+    background:#ff1744;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1512820790803-83ca734da794?w=1200") center/cover;
+    height:350px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:45px;
+    text-shadow:2px 2px 5px black;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.btn{
+    margin-top:15px;
+    padding:12px 25px;
+    background:#ff4081;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    display:inline-block;
+}
+
+/* Books */
+section{
+    padding:40px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1565c0;
+}
+
+.books{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px gray;
+    overflow:hidden;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px;
+}
+
+.price{
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.old{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.discount{
+    background:red;
+    color:white;
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    margin:10px;
+}
+
+.buy{
+    display:inline-block;
+    margin:15px;
+    background:#4caf50;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:20px;
+}
+
+.about,.quality,.contact{
+    background:white;
+    margin:20px;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 10px lightgray;
+}
+
+footer{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="offer">
+🎉 30% OFF ON ALL STORY BOOKS 🎉
+</div>
+
+<header>
+<h1>📚 Story Book World</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Story Books</a>
+<a href="#">About</a>
+<a href="#">Offers</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Welcome to Story Book World</h1>
+<p>Discover Amazing Story Books for Every Child</p>
+<a href="#" class="btn">Shop Now</a>
+</div>
+</div>
+
+<section>
+<h2>Our Story Books</h2>
+
+<div class="books">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400" alt="">
+<h3>The Magic Forest</h3>
+<p class="old">₹350</p>
+<p class="price">₹245</p>
+<div class="discount">30% OFF</div><br>
+<a href="#" class="buy">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400" alt="">
+<h3>The Brave Lion</h3>
+<p class="old">₹300</p>
+<p class="price">₹210</p>
+<div class="discount">30% OFF</div><br>
+<a href="#" class="buy">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=400" alt="">
+<h3>Princess Adventures</h3>
+<p class="old">₹400</p>
+<p class="price">₹280</p>
+<div class="discount">30% OFF</div><br>
+<a href="#" class="buy">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+<section class="quality">
+<h2>Book Quality</h2>
+<ul>
+<li>✔ Premium Quality Paper</li>
+<li>✔ Colorful Illustrations</li>
+<li>✔ Strong Binding</li>
+<li>✔ Easy-to-Read Fonts</li>
+<li>✔ Best for Kids (3–15 Years)</li>
+</ul>
+</section>
+
+<section class="about">
+<h2>About Us</h2>
+<p>
+Story Book World provides educational and entertaining story books for children.
+Our mission is to encourage reading habits, imagination, creativity, and learning through high-quality books.
+</p>
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p><strong>📞 Contact:</strong> +91 98765 43210</p>
+<p><strong>📧 Email:</strong> storybookworld@email.com</p>
+<p><strong>📍 Address:</strong> Main Road, Kolhapur, Maharashtra, India</p>
+</section>
+
+<footer>
+<p>© 2026 Story Book World | All Rights Reserved</p>
+<p>Facebook | Instagram | YouTube</p>
+</footer>
+
+</body>
+</html>
